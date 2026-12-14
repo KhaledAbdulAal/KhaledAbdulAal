@@ -2,10 +2,10 @@
 <h3 align="center">Data Analyst · Excel · Power BI · SQL · Python</h3>
 
 <p align="center">
-  <a href="https://khaledabdulaal.github.io/"><img src="https://img.shields.io/badge/Portfolio-khaledabdulaal.github.io-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/khaled-abdul-aal-b20762246/"><img src="https://img.shields.io/badge/LinkedIn-Khaled_Abdul--Aal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.kaggle.com/khaledabdulaal"><img src="https://img.shields.io/badge/Kaggle-khaledabdulaal-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://khaledabdulaal.github.io/Khaled_Abdul-Aal_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"></a>
+  <a href="https://khaledabdulaal.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/khaled-abdul-aal-b20762246/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/khaledabdulaal"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://khaledabdulaal.github.io/Khaled_Abdul-Aal_CV.pdf"><img src="https://img.shields.io/badge/CV-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"></a>
 </p>
 
 <p align="center">
